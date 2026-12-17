@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.cutout.png
+_frames*/
+motionfx_frames/
+out.mp4
+.DS_Store
+*.tar.xz
+ffmpeg-*static/
